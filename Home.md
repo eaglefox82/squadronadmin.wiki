@@ -1,3 +1,3 @@
-This is the Code Repo for an Admin Project.
+# Squadron Admin Site
 
-This is built on a Laravel framework
+Please read below to gain an understanding of this application.
