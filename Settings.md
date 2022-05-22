@@ -1,0 +1,1 @@
+This section covers the settings changes in which users can make.
