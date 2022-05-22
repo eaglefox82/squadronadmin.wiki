@@ -1,0 +1,1 @@
+This section covers the member management moudule. 
