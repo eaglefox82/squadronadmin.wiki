@@ -4,11 +4,21 @@ This view shows information on the squadron for the current set roll.
 
 From here you can see the current date and the current roll date which all the statics are views for.
 
+Upon logging in, you will be greeted with a Small Welcome Box. This contains the current user, the current date, and the date of the current roll.
+If the current roll date is 6 or more days older than the current date, this date will be shown in red, with a prompt to create a new roll for the current week. Clicking on this prompt will take the user to the create new roll window.
+
 ## Members Present
 This shows the number of members present based on the roll.
 
+This only counts active League members.
+
+![image](https://user-images.githubusercontent.com/20160019/169721544-f804d13c-2e98-48ab-834e-b50732bdcb9d.png)
+
+Clicking on "View Roll" will take you to the [current roll](https://github.com/eaglefox82/squadronadmin/wiki/Rolls) in the in the system
+
+
 ## Members on Roll
-This shows the number of members who are currently active on the roll
+This shows the number of members who are currently active on the roll.
 
 ## Sqn Attendance
 This shows the percentage of members who are present based on the number of the current roll
